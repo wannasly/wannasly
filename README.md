@@ -1,4 +1,4 @@
-[![wannasly — portfolio](assets/banner.png)](https://wannasly.github.io/gitsite/)
+[![wannasly — portfolio](assets/banner-muted.png)](https://wannasly.github.io/gitsite/)
 
 # wannasly
 
