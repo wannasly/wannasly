@@ -1,22 +1,28 @@
+[![wannasly — portfolio](assets/banner.png)](https://wannasly.github.io/gitsite/)
+
 # wannasly
 
-**Software Engineer · Windows applications, networking, and web interfaces**
+I build Windows tools in Rust and web interfaces in TypeScript. I also work on server dashboards and automation, from the database schema to the alerts that tell me when something breaks.
 
-I build tools that make system behavior easier to configure and measure. I’m interested in native UI, networking, and the automation that makes software easier to ship and maintain.
+**[Portfolio ↗](https://wannasly.github.io/gitsite/)** &nbsp; · &nbsp; [Contact](https://wannasly.github.io/gitsite/#contact) &nbsp; · &nbsp; [Email](mailto:wannaslyy@gmail.com)
 
-## Selected work
+## Windows tools
 
-**[Umbra](https://github.com/wannasly/Umbra)** · Native Windows networking client<br>
-Rust and Slint desktop app with selectable Mihomo and sing-box cores, TUN and system proxy modes, and routing by process, domain, and IP range. [Windows releases](https://github.com/wannasly/Umbra/releases/latest)
+<p>
+  <a href="https://github.com/wannasly/Umbra"><img src="assets/umbra.png" width="57%" alt="Umbra routing rules for Windows applications and domains"></a>
+  <a href="https://github.com/wannasly/FastTimer"><img src="assets/fasttimer.png" width="40.7%" alt="FastTimer desktop window with Windows timer controls"></a>
+</p>
 
-**[FastTimer](https://github.com/wannasly/FastTimer)** · Windows timer diagnostics<br>
-Rust and Win32 utility with a tray app and CLI for Native and WinMM timer requests, reproducible `Sleep(1)` benchmarks, and JSON/CSV export. [Windows releases](https://github.com/wannasly/FastTimer/releases/latest)
+**[Umbra](https://github.com/wannasly/Umbra)** &nbsp; · &nbsp; Rust / Slint &nbsp; · &nbsp; [Windows release ↗](https://github.com/wannasly/Umbra/releases/latest)
 
-**[gitsite](https://github.com/wannasly/gitsite)** · Bilingual portfolio frontend<br>
-React and TypeScript site with an English/Russian content model, reduced-motion support, and GitHub Pages deployment. [Live demo](https://wannasly.github.io/gitsite/)
+Choose which apps, domains and IP ranges use a proxy and which connect directly. Umbra supports Mihomo and sing-box in both TUN and system proxy modes.
 
-## Stack
+**[FastTimer](https://github.com/wannasly/FastTimer)** &nbsp; · &nbsp; Rust / Win32 &nbsp; · &nbsp; [Windows release ↗](https://github.com/wannasly/FastTimer/releases/latest)
 
-Rust · Win32 · Slint · TypeScript · React
+How long does `Sleep(1)` actually take on Windows? Run the benchmark from the system tray or CLI, compare timer settings and export the results as CSV or JSON.
 
-[Email](mailto:wannaslyy@gmail.com)
+## Web
+
+**[gitsite](https://github.com/wannasly/gitsite)** &nbsp; · &nbsp; React / TypeScript / Tailwind CSS &nbsp; · &nbsp; [Live site ↗](https://wannasly.github.io/gitsite/)
+
+My portfolio in English and Russian. Both languages share the same page layout, with an interactive intro that respects reduced-motion preferences.
